@@ -1,0 +1,2 @@
+# -kame-hotel-rules
+ルール
